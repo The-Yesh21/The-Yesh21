@@ -1,0 +1,99 @@
+<svg width="850" height="330" viewBox="0 0 850 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .scan-line { animation: scan 3.2s ease-in-out infinite; }
+    .hud-spin { transform-origin: 665px 142px; animation: spin 24s linear infinite; }
+    .fade-1 { animation: fadeIn 0.8s ease-out forwards; opacity: 0; }
+    .fade-2 { animation: fadeIn 0.8s ease-out 0.35s forwards; opacity: 0; }
+    .fade-3 { animation: fadeIn 0.8s ease-out 0.7s forwards; opacity: 0; }
+    .blink { animation: blink 1.2s step-end infinite; }
+
+    @keyframes scan {
+      0%, 100% { transform: translateY(0px); opacity: 0.35; }
+      50% { transform: translateY(132px); opacity: 0.95; }
+    }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="850" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07080c" />
+      <stop offset="100%" stop-color="#0c0f17" />
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#07080c" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="laser" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0" />
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="1" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="avatarClip">
+      <circle cx="665" cy="142" r="50" />
+    </clipPath>
+  </defs>
+
+  
+  <rect x="1" y="1" width="848" height="328" rx="14" fill="url(#bg)" stroke="#1e2433" stroke-width="1.5" />
+
+  
+  <text x="36" y="34" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="1.8">VIEWING // THE-YESH21 IDENTITY</text>
+  <circle cx="748" cy="30" r="3" fill="#22c55e" class="blink" />
+  <text x="758" y="34" fill="#64748b" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">LIVE DATA</text>
+  <line x1="36" y1="48" x2="814" y2="48" stroke="#181d29" stroke-width="1" />
+
+  
+  <g class="fade-1">
+    <text x="42" y="96" fill="#f59e0b" font-family="ui-monospace, monospace" font-size="11.5" letter-spacing="2">HELLO, WORLD. I'M</text>
+  </g>
+  <g class="fade-2">
+    <text x="42" y="142" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="40" font-weight="800" letter-spacing="1.5">YESHWANTH V</text>
+  </g>
+  <g class="fade-3">
+    <text x="42" y="176" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="13.5">Systems · AI/ML · Full-Stack · Edge</text>
+    <text x="42" y="200" fill="#64748b" font-family="ui-monospace, monospace" font-size="11.5">SWE Intern · Co-Founder @ NearBy · Bengaluru, IN</text>
+  </g>
+
+  
+  <circle cx="665" cy="142" r="88" fill="url(#amberGlow)" />
+
+  
+  <g stroke="#d97706" stroke-width="1.5" opacity="0.8">
+    <path d="M585 84 V70 H599" />
+    <path d="M731 70 H745 V84" />
+    <path d="M585 200 V214 H599" />
+    <path d="M731 214 H745 V200" />
+  </g>
+
+  
+  <circle cx="665" cy="142" r="58" stroke="#f59e0b" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.55" class="hud-spin" />
+
+  
+  
+  <circle cx="665" cy="142" r="50" stroke="#f59e0b" stroke-width="1.5" opacity="0.65" />
+
+  
+  <rect x="590" y="74" width="150" height="2" fill="url(#laser)" class="scan-line" />
+
+  
+  <line x1="36" y1="246" x2="814" y2="246" stroke="#181d29" stroke-width="1" />
+
+  
+  <rect x="42" y="256" width="24" height="2.5" rx="1" fill="#38bdf8" />
+  <text x="42" y="286" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="22" font-weight="700">57</text>
+  <text x="42" y="304" fill="#64748b" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">REPOSITORIES</text>
+
+  <rect x="236" y="256" width="24" height="2.5" rx="1" fill="#f59e0b" />
+  <text x="236" y="286" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="22" font-weight="700">1</text>
+  <text x="236" y="304" fill="#64748b" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">STARS</text>
+
+  <rect x="430" y="256" width="24" height="2.5" rx="1" fill="#22c55e" />
+  <text x="430" y="286" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="22" font-weight="700">1,068</text>
+  <text x="430" y="304" fill="#64748b" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">CONTRIBUTIONS</text>
+
+  <rect x="640" y="256" width="24" height="2.5" rx="1" fill="#a855f7" />
+  <text x="640" y="286" fill="#f8fafc" font-family="ui-monospace, monospace" font-size="22" font-weight="700">1</text>
+  <text x="640" y="304" fill="#64748b" font-family="ui-monospace, monospace" font-size="10" letter-spacing="1.2">FOLLOWERS</text>
+</svg>
