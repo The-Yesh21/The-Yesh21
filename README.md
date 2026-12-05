@@ -1,11 +1,6 @@
 <div align="center">
 
-# YESHWANTH V
-
----
-
-Systems · AI/ML · Full-Stack · Edge  
-<sub>SWE Intern · Co-Founder @ NearBy · Bengaluru, India</sub>
+<img src="./assets/header-holo.svg" width="100%" alt="Yeshwanth V — Collector's Edition Holo Card"/>
 
 <br/>
 
