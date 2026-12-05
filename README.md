@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="./assets/header-holo.svg" width="100%" alt="Yeshwanth V — Collector's Edition Holo Card"/>
+<img src="./assets/header-hud.svg" width="100%" alt="Solar System — @the-yesh21"/>
 
 <br/>
 
-<img src="./assets/repo-galaxy.svg" width="100%" alt="Repo Galaxy — @the-yesh21"/>
+*I am the sun; my languages are the planets and my projects their moons.*
 
-<br/>
-
-**57** public repositories, **1** star, **1,064** contributions in the last year, a longest streak of **13** days, and **1** follower.
+**57** public repositories · **1** star · **1,069** contributions · **13d** longest streak · **1** follower
 
 </div>
 
