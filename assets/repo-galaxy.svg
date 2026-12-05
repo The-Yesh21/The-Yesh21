@@ -1,0 +1,158 @@
+<svg width="850" height="360" viewBox="0 0 850 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .spin-dust {
+      transform-origin: 575px 185px;
+      animation: spin 45s linear infinite;
+    }
+    .orbit-inner {
+      transform-origin: 575px 185px;
+      animation: spin 28s linear infinite;
+    }
+    .orbit-outer {
+      transform-origin: 575px 185px;
+      animation: spin 40s linear infinite;
+    }
+    .counter-inner {
+      animation: counterSpin 28s linear infinite;
+    }
+    .counter-outer {
+      animation: counterSpin 40s linear infinite;
+    }
+    .core-pulse {
+      transform-origin: 575px 185px;
+      animation: pulse 4s ease-in-out infinite;
+    }
+    .twinkle {
+      animation: twinkle 3s ease-in-out infinite;
+    }
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes counterSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(-360deg); }
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 0.85; }
+      50% { transform: scale(1.12); opacity: 1; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 0.85; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="850" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d1a" />
+      <stop offset="50%" stop-color="#0d1326" />
+      <stop offset="100%" stop-color="#090c16" />
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#090d1a" stop-opacity="0" />
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect x="1" y="1" width="848" height="358" rx="16" fill="url(#bg)" stroke="#233054" stroke-width="1.5" />
+
+  
+  <g fill="#94a3b8" class="twinkle">
+    <circle cx="420" cy="45" r="1.1" /><circle cx="510" cy="70" r="1.3" /><circle cx="670" cy="50" r="1" />
+    <circle cx="760" cy="110" r="1.4" /><circle cx="460" cy="300" r="1.1" /><circle cx="720" cy="290" r="1.2" />
+    <circle cx="380" cy="180" r="1" /><circle cx="790" cy="240" r="1.2" /><circle cx="610" cy="320" r="1.3" />
+  </g>
+
+  
+  <text x="42" y="56" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="2">REPO GALAXY</text>
+  <text x="42" y="92" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="800">@the-yesh21</text>
+  <text x="42" y="118" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="13">1 star · 57 repositories</text>
+  <text x="42" y="140" fill="#64748b" font-family="system-ui, sans-serif" font-size="12">Each star is a repository, sized by its stars.</text>
+
+  
+  <text x="42" y="218" fill="#64748b" font-family="ui-monospace, monospace" font-size="11" letter-spacing="1.5">ARMS</text>
+
+  <circle cx="48" cy="242" r="4.5" fill="#facc15" />
+  <text x="62" y="246" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">JavaScript</text>
+  <text x="175" y="246" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">30%</text>
+
+  <circle cx="48" cy="268" r="4.5" fill="#3b82f6" />
+  <text x="62" y="272" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">TypeScript</text>
+  <text x="175" y="272" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">22%</text>
+
+  <circle cx="48" cy="294" r="4.5" fill="#f97316" />
+  <text x="62" y="298" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">HTML</text>
+  <text x="175" y="298" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">14%</text>
+
+  <circle cx="48" cy="320" r="4.5" fill="#38bdf8" />
+  <text x="62" y="324" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="13" font-weight="600">Python</text>
+  <text x="175" y="324" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">14%</text>
+
+  
+  <g class="core-pulse">
+    <circle cx="575" cy="185" r="135" fill="url(#coreGlow)" />
+    <ellipse cx="575" cy="185" rx="22" ry="12" fill="#38bdf8" opacity="0.3" filter="url(#glow)" />
+    <circle cx="575" cy="185" r="7" fill="#e0f2fe" filter="url(#glow)" />
+  </g>
+
+  
+  <g class="spin-dust" opacity="0.75">
+    <circle cx="545" cy="160" r="2" fill="#facc15" /><circle cx="520" cy="145" r="2.2" fill="#38bdf8" />
+    <circle cx="605" cy="160" r="2" fill="#f97316" /><circle cx="635" cy="195" r="2.5" fill="#f97316" />
+    <circle cx="560" cy="220" r="2" fill="#3b82f6" /><circle cx="595" cy="235" r="2" fill="#3b82f6" />
+    <circle cx="660" cy="240" r="1.8" fill="#facc15" /><circle cx="690" cy="275" r="2" fill="#facc15" />
+    <circle cx="490" cy="120" r="1.8" fill="#38bdf8" /><circle cx="555" cy="115" r="2" fill="#facc15" />
+    <circle cx="620" cy="130" r="2.2" fill="#3b82f6" /><circle cx="515" cy="235" r="2" fill="#38bdf8" />
+    <circle cx="650" cy="140" r="1.8" fill="#facc15" /><circle cx="495" cy="205" r="2" fill="#f97316" />
+  </g>
+
+  
+  <g class="orbit-inner">
+    
+    <g transform="translate(525, 200)">
+      <circle cx="0" cy="0" r="4.5" fill="#3b82f6" filter="url(#glow)" />
+      <g class="counter-inner">
+        <text x="10" y="4" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Alma ★ 0</text>
+      </g>
+    </g>
+    
+    <g transform="translate(625, 195)">
+      <circle cx="0" cy="0" r="7.5" fill="#f97316" filter="url(#glow)" />
+      <g class="counter-inner">
+        <text x="12" y="4" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">Final-Year-Project ★ 1</text>
+      </g>
+    </g>
+  </g>
+
+  
+  <g class="orbit-outer">
+    
+    <g transform="translate(515, 125)">
+      <circle cx="0" cy="0" r="4.5" fill="#38bdf8" filter="url(#glow)" />
+      <g class="counter-outer">
+        <text x="10" y="4" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">talk-to-pdf ★ 0</text>
+      </g>
+    </g>
+    
+    <g transform="translate(650, 130)">
+      <circle cx="0" cy="0" r="4.5" fill="#f97316" filter="url(#glow)" />
+      <g class="counter-outer">
+        <text x="10" y="4" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">DBMS_Project ★ 0</text>
+      </g>
+    </g>
+    
+    <g transform="translate(565, 268)">
+      <circle cx="0" cy="0" r="4" fill="#3b82f6" filter="url(#glow)" />
+      <g class="counter-outer">
+        <text x="10" y="4" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="12" font-weight="600">jio ★ 0</text>
+      </g>
+    </g>
+  </g>
+</svg>
