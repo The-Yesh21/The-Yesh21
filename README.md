@@ -9,9 +9,7 @@ Systems · AI/ML · Full-Stack · Edge
 
 <br/>
 
-<!-- GITSKINS: REPO GALAXY CARD -->
-<!-- Replace the src below with the image/SVG URL exported from gitskins.com -->
-<img src="PASTE_YOUR_GITSKINS_REPO_GALAXY_URL_HERE" width="100%" alt="Repo Galaxy — @the-yesh21"/>
+<img src="./assets/repo-galaxy.svg" width="100%" alt="Repo Galaxy — @the-yesh21"/>
 
 <br/>
 
@@ -23,10 +21,8 @@ Systems · AI/ML · Full-Stack · Edge
 
 ## Brightest stars
 
-<!-- GITSKINS: PROJECTS.LIST CARD -->
-<!-- Replace the src below with the image/SVG URL exported from gitskins.com -->
 <div align="center">
-  <img src="PASTE_YOUR_GITSKINS_PROJECTS_LIST_URL_HERE" width="100%" alt="Projects List"/>
+  <img src="./assets/projects-list.svg" width="100%" alt="Projects List"/>
 </div>
 
 <br/>
